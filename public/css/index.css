@@ -14,6 +14,15 @@ body {
 
 }
 
+.user-status {
+    color: white;
+}
+
+.icon-log {
+    width: 30px;
+    cursor: pointer;
+}
+
 @media (max-width: 768px) {
 
     .login-form {
@@ -26,9 +35,7 @@ body {
 .login-form input {
     display: block;
 
-}
-
-    
+}    
 }
 
 footer {

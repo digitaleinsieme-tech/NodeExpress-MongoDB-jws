@@ -1,10 +1,10 @@
 const express = require("express");
 const router = express.Router();
 const User = require("../../models/User");
-const {requireAuth} = require('../../middleware/mdb/verifyAccessToken');
+const {checkAuth, requireAuth} = require('../../middleware/mdb/verifyAccessToken');
 
 router.route("/all-users")
-    .get(requireAuth, async (req, res) => {
+    .get([checkAuth, requireAuth], async (req, res) => {
         try {
             const users = await User.find();
 
@@ -14,9 +14,9 @@ router.route("/all-users")
             mainContent: "List all users",
             allUsers: users,
             user: {
-            username: "Peppe",
-            role: "admin"
-        }
+            name: req.user.name,
+            role: req.user.role
+          }
         });
           
         } catch (err) {

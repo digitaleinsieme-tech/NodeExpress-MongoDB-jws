@@ -11,7 +11,7 @@ router.route('/admin')
         sectionTitle: 'Admin restricted page',
         mainContent: 'just for admin',
         user: {
-            username: req.user.name,
+            name: req.user.name,
             role: req.user.role
         }
     })

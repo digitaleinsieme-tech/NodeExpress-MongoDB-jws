@@ -52,10 +52,17 @@
                 </li>
                 <% } %>
 
-                <% if (user) { %>
 
+                <% if (user) { %>
     <li class="nav-item">
-        <p>User online</p>
+        <p>
+            <span class="user-status">
+                <small><%= user?.name || 'Guest' %></small>
+            </span>
+            <a href="/mdb/logout">
+                <img class="icon-log" src="/img/logout.png" alt="Logout">        
+            </a>
+        </p>        
     </li>
 
 <% } else { %>
