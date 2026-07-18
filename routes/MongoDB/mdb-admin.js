@@ -1,8 +1,10 @@
 const express = require('express');
 const router = express.Router();
 
+const {requireAuth, requireAuthAdmin} = require('../../middleware/mdb/verifyAccessToken');
+
 router.route('/admin')
-.get( require('../../middleware/mdb/verifyAccessToken'), (req, res, next)=>{
+.get([requireAuth, requireAuthAdmin], (req, res, next)=>{
     
     res.render('admin-user', {
         title: 'Admin area',

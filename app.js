@@ -55,9 +55,11 @@ app.use(responseTime());
 const {morganLogger} = require('./logger/logger-morgan');
 app.use(morganLogger('./logs', 'serverLog.txt'));
 
+const { checkAuth } = require("./middleware/mdb/verifyAccessToken");
+app.use(checkAuth);
 
 //routes-------------------------------------------
-app.get('/', require('./middleware/mdb/verifyAccessToken'), (req, res)=>{
+app.get('/', (req, res)=>{
     res.render('home', {
         title: 'Home',
         sectionTitle: "Home",
@@ -74,6 +76,7 @@ app.use('/mdb', [
     require('./routes/MongoDB/mdb-user'),
     require('./routes/MongoDB/mdb-all-users'), 
     require('./routes/MongoDB/mdb-login'),
+    require('./routes/MongoDB/mdb-logout'),
     require('./routes/MongoDB/mdb-register'),
     require('./routes/MongoDB/mdb-admin'),
     require('./routes/MongoDB/mdb-refreshT')

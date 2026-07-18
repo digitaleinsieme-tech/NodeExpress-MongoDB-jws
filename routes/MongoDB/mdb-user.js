@@ -1,9 +1,9 @@
 const express = require('express');
 const router = express.Router();
-
+const {requireAuth} = require('../../middleware/mdb/verifyAccessToken');
 
 router.route('/my-page')
-.get(require('../../middleware/mdb/verifyAccessToken'), (req,res)=>{
+.get(requireAuth, (req,res)=>{
      res.render('user-auth', {
           title: "User auth",
           sectionTitle: "Restricted page",
