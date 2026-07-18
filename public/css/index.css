@@ -1,0 +1,40 @@
+body {
+    width: 80%;
+    display: block;
+    margin: 0 auto;
+}
+
+.user-auth {
+    background-color: blanchedalmond;
+}
+
+.login-form {
+    padding: 0.2em;
+    background-color: lightgray;
+
+}
+
+@media (max-width: 768px) {
+
+    .login-form {
+    padding: 0.2em;
+    background-color: lightgray;
+    width: max-content;
+
+}
+
+.login-form input {
+    display: block;
+
+}
+
+    
+}
+
+footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}

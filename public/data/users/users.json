@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Mario",
+    "lname": "Rossi",
+    "age": 28,
+    "job": "Frontend Developer",
+    "email": "mario.rossi@example.com",
+    "password": "Password123!",
+    "role": "User"
+  },
+  {
+    "id": 2,
+    "name": "Luigi",
+    "lname": "Bianchi",
+    "age": 35,
+    "job": "Backend Developer",
+    "email": "luigi.bianchi@example.com",
+    "password": "Password123!",
+    "role": "Admin"
+  },
+  {
+    "id": 3,
+    "name": "Giulia",
+    "lname": "Verdi",
+    "age": 31,
+    "job": "UI/UX Designer",
+    "email": "giulia.verdi@example.com",
+    "password": "Password123!",
+    "role": "Editor"
+  },
+  {
+    "id": 4,
+    "name": "Francesca",
+    "lname": "Neri",
+    "age": 26,
+    "job": "QA Engineer",
+    "email": "francesca.neri@example.com",
+    "password": "Password123!",
+    "role": "User"
+  },
+  {
+    "id": 5,
+    "name": "Alessandro",
+    "lname": "Ferrari",
+    "age": 40,
+    "job": "Project Manager",
+    "email": "alessandro.ferrari@example.com",
+    "password": "Password123!",
+    "role": "Admin"
+  },
+  {
+    "id": 6,
+    "name": "Sara",
+    "lname": "Romano",
+    "age": 29,
+    "job": "DevOps Engineer",
+    "email": "sara.romano@example.com",
+    "password": "Password123!",
+    "role": "Editor"
+  },
+  {
+    "id": 7,
+    "name": "Marco",
+    "lname": "Conti",
+    "age": 33,
+    "job": "Mobile Developer",
+    "email": "marco.conti@example.com",
+    "password": "Password123!",
+    "role": "User"
+  },
+  {
+    "id": 8,
+    "name": "Elena",
+    "lname": "Gallo",
+    "age": 37,
+    "job": "Data Analyst",
+    "email": "elena.gallo@example.com",
+    "password": "Password123!",
+    "role": "Editor"
+  },
+  {
+    "id": 9,
+    "name": "Davide",
+    "lname": "Moretti",
+    "age": 30,
+    "job": "System Administrator",
+    "email": "davide.moretti@example.com",
+    "password": "Password123!",
+    "role": "User"
+  },
+  {
+    "id": 10,
+    "name": "Chiara",
+    "lname": "Costa",
+    "age": 27,
+    "job": "Full Stack Developer",
+    "email": "chiara.costa@example.com",
+    "password": "Password123!",
+    "role": "Admin"
+  }
+]
